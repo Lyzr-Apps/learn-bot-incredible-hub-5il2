@@ -1,0 +1,21 @@
+{
+  "agent_name": "Learning Content Agent",
+  "agent_id": "69994600a3f97c34732baec2",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "recommendations": [
+      {
+        "name": "string",
+        "content_type": "string",
+        "description": "string",
+        "why_recommended": "string",
+        "pricing": "string",
+        "url": "string",
+        "format": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "agent_name": "Recommendation Coordinator",
+  "agent_id": "6999461537b6d94b64a41aed",
+  "description": "Receives user preferences, routes to specialized sub-agents, aggregates their outputs into a unified, prioritized recommendation report with reasoning for each suggestion",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_summary": "string",
+    "courses_and_platforms": [
+      {
+        "name": "string",
+        "platform": "string",
+        "description": "string",
+        "why_recommended": "string",
+        "pricing": "string",
+        "url": "string",
+        "format": "string"
+      }
+    ],
+    "communication_tools": [
+      {
+        "name": "string",
+        "category": "string",
+        "description": "string",
+        "why_recommended": "string",
+        "pricing": "string",
+        "url": "string",
+        "best_for": "string"
+      }
+    ],
+    "learning_content": [
+      {
+        "name": "string",
+        "content_type": "string",
+        "description": "string",
+        "why_recommended": "string",
+        "pricing": "string",
+        "url": "string",
+        "format": "string"
+      }
+    ],
+    "recommendation_strategy": "string"
+  },
+  "example_response": {
+    "overall_summary": "sample string",
+    "courses_and_platforms": [
+      {
+        "name": "sample string",
+        "platform": "sample string",
+        "description": "sample string",
+        "why_recommended": "sample string",
+        "pricing": "sample string",
+        "url": "sample string",
+        "format": "sample string"
+      }
+    ],
+    "communication_tools": [
+      {
+        "name": "sample string",
+        "category": "sample string",
+        "description": "sample string",
+        "why_recommended": "sample string",
+        "pricing": "sample string",
+        "url": "sample string",
+        "best_for": "sample string"
+      }
+    ],
+    "learning_content": [
+      {
+        "name": "sample string",
+        "content_type": "sample string",
+        "description": "sample string",
+        "why_recommended": "sample string",
+        "pricing": "sample string",
+        "url": "sample string",
+        "format": "sample string"
+      }
+    ],
+    "recommendation_strategy": "sample string"
+  }
+}

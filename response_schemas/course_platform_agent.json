@@ -1,0 +1,21 @@
+{
+  "agent_name": "Course & Platform Agent",
+  "agent_id": "69994600989b4f2ac3c26bbd",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "recommendations": [
+      {
+        "name": "string",
+        "platform": "string",
+        "description": "string",
+        "why_recommended": "string",
+        "pricing": "string",
+        "url": "string",
+        "format": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}

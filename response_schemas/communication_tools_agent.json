@@ -1,0 +1,21 @@
+{
+  "agent_name": "Communication Tools Agent",
+  "agent_id": "6999460002de7ae3dd4c1b1a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "recommendations": [
+      {
+        "name": "string",
+        "category": "string",
+        "description": "string",
+        "why_recommended": "string",
+        "pricing": "string",
+        "url": "string",
+        "best_for": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}

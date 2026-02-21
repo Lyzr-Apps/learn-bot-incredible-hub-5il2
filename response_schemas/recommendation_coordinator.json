@@ -1,0 +1,44 @@
+{
+  "agent_name": "Recommendation Coordinator",
+  "agent_id": "6999461537b6d94b64a41aed",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "overall_summary": "string",
+    "courses_and_platforms": [
+      {
+        "name": "string",
+        "platform": "string",
+        "description": "string",
+        "why_recommended": "string",
+        "pricing": "string",
+        "url": "string",
+        "format": "string"
+      }
+    ],
+    "communication_tools": [
+      {
+        "name": "string",
+        "category": "string",
+        "description": "string",
+        "why_recommended": "string",
+        "pricing": "string",
+        "url": "string",
+        "best_for": "string"
+      }
+    ],
+    "learning_content": [
+      {
+        "name": "string",
+        "content_type": "string",
+        "description": "string",
+        "why_recommended": "string",
+        "pricing": "string",
+        "url": "string",
+        "format": "string"
+      }
+    ],
+    "recommendation_strategy": "string"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "agents": {
+    "course_platform_agent": {
+      "agent_id": "69994600989b4f2ac3c26bbd",
+      "name": "Course & Platform Agent"
+    },
+    "communication_tools_agent": {
+      "agent_id": "6999460002de7ae3dd4c1b1a",
+      "name": "Communication Tools Agent"
+    },
+    "learning_content_agent": {
+      "agent_id": "69994600a3f97c34732baec2",
+      "name": "Learning Content Agent"
+    },
+    "recommendation_coordinator": {
+      "agent_id": "6999461537b6d94b64a41aed",
+      "name": "Recommendation Coordinator",
+      "is_manager": true
+    }
+  }
+}
